@@ -80,6 +80,9 @@ nav ul a:hover{color:var(--red)}
 .rules li{break-inside:avoid;margin-bottom:14px}
 .rules b{font-family:Bitter,serif}
 .contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.call{background:var(--green);color:#fff;border-radius:18px;padding:26px}
+.call .phone{display:block;font-family:Bitter,serif;font-weight:800;font-size:clamp(30px,4vw,42px);color:var(--gold);text-decoration:none;margin:6px 0 18px;white-space:nowrap}
+.call .row{display:flex;gap:12px;flex-wrap:wrap}
 .todo{border:2px dashed var(--gold);border-radius:16px;padding:20px 22px}
 .todo h3{color:var(--red);margin-bottom:8px}
 footer{font-size:14.5px}
@@ -91,8 +94,8 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 
 <nav><div class="wrap">
   <a href="#top"><img class="logo" src="img/logo.png" alt="Nadti River Homestay"></a>
-  <ul><li><a href="#stay">Stay</a></li><li><a href="#rooms">Rooms</a></li><li><a href="#river">River &amp; grounds</a></li><li><a href="#reviews">Reviews</a></li></ul>
-  <a class="btn" href="#book">Book a stay</a>
+  <ul><li><a href="#stay">Stay</a></li><li><a href="#rooms">Rooms</a></li><li><a href="#river">River &amp; grounds</a></li></ul>
+  <a class="btn" href="tel:+917892424183">Book a stay</a>
 </div></nav>
 
 <header class="hero" id="top">
@@ -168,7 +171,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
   </div>
 </div></section>
 
-<section class="band tint" id="reviews"><div class="wrap contact">
+<section class="band tint" id="reviews" hidden><div class="wrap contact">
   <div>
     <h2>What guests say</h2>
     <p class="lead" style="margin-top:14px">Your latest Google reviews and star rating will show here, updating on their own.</p>
@@ -176,7 +179,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
   <div class="todo"><h3>Google reviews feed</h3><p style="margin:0">Switches on once the site is hosted on its own web address. Preview pages can't load outside feeds.</p></div>
 </div></section>
 
-<section class="band" id="insta"><div class="wrap contact">
+<section class="band" id="insta" hidden><div class="wrap contact">
   <div>
     <h2>Follow us on Instagram</h2>
     <p class="lead" style="margin-top:14px">Your newest Instagram posts will appear here as a photo grid, so the site stays fresh whenever you post.</p>
@@ -190,9 +193,10 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
     <p class="lead" style="margin-top:14px">Tell us your dates, the number of guests and which meals you'd like. A 60% advance confirms the booking.</p>
     <p><b>Nadti River Homestay</b><br>Adugodu, Araga, Thirthahalli, Karnataka</p>
   </div>
-  <div class="todo">
-    <h3>Contact details needed</h3>
-    <p style="margin:0">Phone, WhatsApp number, email and the Google Maps link go here. Waiting on these from Sushma before the site goes live.</p>
+  <div class="call">
+    <h3>Call to book</h3>
+    <a class="phone" href="tel:+917892424183">+91 78924 24183</a>
+    <div class="row"><a class="btn" href="tel:+917892424183">Call now</a><a class="btn ghost" href="https://wa.me/917892424183">WhatsApp us</a></div>
   </div>
 </div></section>
 
