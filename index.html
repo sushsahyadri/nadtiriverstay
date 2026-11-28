@@ -19,7 +19,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Nadti River Homestay","url":"https://nadtiriverstay.com/","image":"https://nadtiriverstay.com/img/og.jpg","telephone":"+91-7892424183","priceRange":"From ₹1,500 per person per night","checkinTime":"13:00","checkoutTime":"11:00","address":{"@type":"PostalAddress","streetAddress":"Adugodu, Araga","addressLocality":"Thirthahalli","addressRegion":"Karnataka","addressCountry":"IN"},"sameAs":["https://www.instagram.com/nadtiriverhomestay/"]}
+{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Nadti River Homestay","url":"https://nadtiriverstay.com/","image":"https://nadtiriverstay.com/img/og.jpg","telephone":"+91-7892424183","priceRange":"From ₹1,500 per person per night","checkinTime":"13:00","checkoutTime":"11:00","address":{"@type":"PostalAddress","streetAddress":"Adugodu, Araga","addressLocality":"Thirthahalli","addressRegion":"Karnataka","postalCode":"577414","addressCountry":"IN"},"geo":{"@type":"GeoCoordinates","latitude":13.7613513,"longitude":75.214236},"sameAs":["https://www.instagram.com/nadtiriverhomestay/"]}
 </script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -107,6 +107,11 @@ nav ul a:hover{color:var(--red)}
 .call .row{display:flex;gap:12px;flex-wrap:wrap}
 .igstrip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .igstrip img{aspect-ratio:1;border-radius:12px}
+.rating{display:grid;justify-items:start;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;text-decoration:none}
+.rating .score{font-family:Bitter,serif;font-weight:800;font-size:72px;line-height:1;color:var(--red)}
+.rating .stars{color:var(--gold);font-size:28px;letter-spacing:3px}
+.map{border-radius:18px;overflow:hidden;aspect-ratio:4/3;border:1px solid var(--line);background:var(--card)}
+.map iframe{width:100%;height:100%;border:0;display:block}
 .todo{border:2px dashed var(--gold);border-radius:16px;padding:20px 22px}
 .todo h3{color:var(--red);margin-bottom:8px}
 footer{font-size:14.5px}
@@ -120,7 +125,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 
 <nav><div class="wrap">
   <a href="#top"><img class="logo" src="img/logo.png" alt="Nadti River Homestay"></a>
-  <ul><li><a href="#stay">Stay</a></li><li><a href="#rooms">Rooms</a></li><li><a href="#river">River &amp; grounds</a></li></ul>
+  <ul><li><a href="#stay">Stay</a></li><li><a href="#rooms">Rooms</a></li><li><a href="#river">River &amp; grounds</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#find">Find us</a></li></ul>
   <a class="btn" href="tel:+917892424183">Book a stay</a>
 </div></nav>
 
@@ -197,12 +202,22 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
   </div>
 </div></section>
 
-<section class="band tint" id="reviews" hidden><div class="wrap contact">
+<section class="band tint" id="reviews"><div class="wrap contact">
   <div>
-    <h2>What guests say</h2>
-    <p class="lead" style="margin-top:14px">Your latest Google reviews and star rating will show here, updating on their own.</p>
+    <h2>Loved by our guests</h2>
+    <p class="lead" style="margin-top:14px">Read what guests say about their stay on our Google listing.</p>
+    <a class="btn" href="https://www.google.com/maps/place/Nadti+River+Home+Stay/@13.7613513,75.214236,17z/data=!4m6!3m5!1s0x3bbb71473b125835:0x58469261f307c2b9!8m2!3d13.7613513!4d75.214236" style="margin-top:8px">Read our Google reviews</a>
   </div>
-  <div class="todo"><h3>Google reviews feed</h3><p style="margin:0">Switches on once the site is hosted on its own web address. Preview pages can't load outside feeds.</p></div>
+  <a class="rating" href="https://www.google.com/maps/place/Nadti+River+Home+Stay/@13.7613513,75.214236,17z/data=!4m6!3m5!1s0x3bbb71473b125835:0x58469261f307c2b9!8m2!3d13.7613513!4d75.214236"><span class="score">4.9</span><span class="stars" aria-hidden="true">★★★★★</span><span>from 80 Google reviews</span></a>
+</div></section>
+
+<section class="band" id="find"><div class="wrap contact">
+  <div>
+    <h2>Find us</h2>
+    <p class="lead" style="margin-top:14px">Adugodu, Araga Post, Thirthahalli, Karnataka 577414. Just off the Nadti river, in the areca plantations of Malnad.</p>
+    <div class="row" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px"><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=13.7613513,75.214236">Get directions</a><a class="btn ghost" href="https://www.google.com/maps/place/Nadti+River+Home+Stay/@13.7613513,75.214236,17z/data=!4m6!3m5!1s0x3bbb71473b125835:0x58469261f307c2b9!8m2!3d13.7613513!4d75.214236">Open in Google Maps</a></div>
+  </div>
+  <div class="map"><iframe title="Map showing Nadti River Homestay" src="https://www.google.com/maps?q=13.7613513,75.214236&amp;z=14&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
 </div></section>
 
 <section class="band" id="insta"><div class="wrap">
@@ -226,7 +241,7 @@ s.src="https://w.behold.so/widget.js";setTimeout(()=>{d.head.append(s);},0);
   <div>
     <h2>Plan your stay</h2>
     <p class="lead" style="margin-top:14px">Tell us your dates, the number of guests and which meals you'd like. A 60% advance confirms the booking.</p>
-    <p><b>Nadti River Homestay</b><br>Adugodu, Araga, Thirthahalli, Karnataka</p>
+    <p><b>Nadti River Homestay</b><br>Adugodu, Araga Post, Thirthahalli, Karnataka 577414</p>
   </div>
   <div class="call">
     <h3>WhatsApp or call to book</h3>
