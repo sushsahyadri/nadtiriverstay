@@ -1,0 +1,203 @@
+<title>Nadti River Homestay</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, calm: a riverside homestay in the Malnad hills
+   IDEA a printed estate signboard and guide card: areca green, laterite red paths, Mangalore-tile terracotta
+   PICTURE the drone view down the laterite path through the areca plantation, full bleed
+   COLOUR white ground, deep areca green bands, laterite red accent, mango yellow for prices
+   TYPE Bitter (signboard slab) + Karla
+   LAYOUT hero photo full-bleed with name low-left; then bands: stay+tariff, rooms, river, food, rules, contact */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#16231b,#e9efe9);--soft:light-dark(#4c5c51,#a9b8ad);--green:light-dark(#14472f,#1b3a29);--green2:light-dark(#e7f0e9,#16261d);--red:light-dark(#b23b22,#ef7c5e);--gold:#f2b632;--line:light-dark(#d9e3db,#2a3d31);--card:light-dark(#f6f9f6,#14231a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16.5px/1.6 Karla,system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3{font-family:Bitter,Georgia,serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+h2{font-size:clamp(30px,4.2vw,46px);font-weight:800}
+h3{font-size:21px;font-weight:700}
+p{margin:0 0 12px}
+a{color:inherit}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.lead{font-size:18px;color:var(--soft);max-width:62ch}
+.green{background:var(--green);color:#f1f6f1}
+.green .lead,.green .soft{color:#c4d6c8}
+.tint{background:var(--green2)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px,env(safe-area-inset-right,0px)) 10px max(5vw,16px,env(safe-area-inset-left,0px))}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{height:38px;width:auto;object-fit:contain;background:#fff;border-radius:6px;padding:2px 6px}
+nav ul{display:flex;gap:4px 18px;list-style:none;margin:0 0 0 auto;padding:0;flex-wrap:wrap;font-weight:500}
+nav ul a{text-decoration:none;padding:6px 0;display:inline-block}
+nav ul a:hover{color:var(--red)}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:999px}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;border:2px solid currentColor;color:inherit}
+.hero{position:relative;min-height:min(86svh,760px);display:grid;align-items:end;color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,24,14,.05) 30%,rgba(8,24,14,.82))}
+.hero .band{position:relative;z-index:1;width:100%}
+.hero h1{font-size:clamp(44px,8vw,92px);font-weight:800;max-width:11ch}
+.hero .sub{font-size:clamp(18px,2.2vw,23px);margin:14px 0 6px;max-width:34ch}
+.hero .loc{color:#d7e6da;margin-bottom:24px}
+.hero .row{display:flex;gap:12px 14px;flex-wrap:wrap;align-items:center}
+.price{background:var(--gold);color:#1b1405;font-weight:700;padding:10px 16px;border-radius:12px;white-space:nowrap}
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,4vw,64px);align-items:start}
+.tariff{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.big{font-family:Bitter,serif;font-size:clamp(44px,6vw,64px);font-weight:800;line-height:1;color:var(--red)}
+.tick{list-style:none;padding:0;margin:14px 0}
+.tick li{padding:7px 0 7px 30px;position:relative;border-bottom:1px solid var(--line)}
+.tick li::before{content:"";position:absolute;left:4px;top:15px;width:12px;height:7px;border-left:2.5px solid var(--red);border-bottom:2.5px solid var(--red);transform:rotate(-45deg)}
+.times{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.times div{background:var(--green);color:#fff;border-radius:12px;padding:12px 16px}
+.times b{display:block;font-family:Bitter,serif;font-size:26px}
+.note{font-size:14.5px;color:var(--soft)}
+.rooms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:34px}
+.room{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.room .ph{aspect-ratio:4/3;display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:3px}
+.room .ph img:first-child{grid-row:span 2}
+.room .tx{padding:18px 20px 22px}
+.room p{color:var(--soft);margin:8px 0 0}
+.roomgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:30px}
+.roomgrid figure{margin:0;aspect-ratio:4/3;border-radius:12px;overflow:hidden}
+.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:180px;grid-auto-flow:dense;gap:10px;margin-top:32px}
+.mosaic figure{margin:0;border-radius:12px;overflow:hidden;position:relative}
+.mosaic .w{grid-column:span 2}.mosaic .t{grid-row:span 2}
+.mosaic figcaption{position:absolute;left:10px;bottom:10px;background:rgba(10,25,16,.75);color:#fff;font-size:13.5px;padding:3px 9px;border-radius:6px}
+.food{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:34px}
+.menu{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;color:var(--ink)}
+.menu .tag{font-family:Bitter,serif;font-weight:800;font-size:28px;color:var(--red);white-space:nowrap}
+.menu h4{margin:16px 0 4px;font-size:15px}
+.menu ul{margin:0;padding-left:18px}
+.menu .thali{aspect-ratio:3/2;border-radius:12px;overflow:hidden;margin:12px 0}
+.snacks{width:100%;border-collapse:collapse;font-size:15.5px}
+.snacks td{padding:5px 0;border-bottom:1px solid var(--line)}
+.snacks td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;padding-left:10px}
+.rules{columns:2;column-gap:44px;margin-top:30px;padding-left:22px}
+.rules li{break-inside:avoid;margin-bottom:14px}
+.rules b{font-family:Bitter,serif}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.todo{border:2px dashed var(--gold);border-radius:16px;padding:20px 22px}
+.todo h3{color:var(--red);margin-bottom:8px}
+footer{font-size:14.5px}
+footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
+@media(max-width:980px){.rooms,.food{grid-template-columns:repeat(2,minmax(0,1fr))}.mosaic{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.split,.contact{grid-template-columns:minmax(0,1fr)}.rules{columns:1}}
+@media(max-width:600px){.roomgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}nav ul{display:none}nav .btn{margin-left:auto;padding:9px 16px}.rooms,.food{grid-template-columns:minmax(0,1fr)}.mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:140px}.mosaic .w{grid-column:span 2}}
+</style>
+
+<nav><div class="wrap">
+  <a href="#top"><img class="logo" src="img/logo.png" alt="Nadti River Homestay"></a>
+  <ul><li><a href="#stay">Stay</a></li><li><a href="#rooms">Rooms</a></li><li><a href="#river">River &amp; grounds</a></li><li><a href="#reviews">Reviews</a></li></ul>
+  <a class="btn" href="#book">Book a stay</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <img src="img/areca-path.jpg" alt="Aerial view of the laterite path through the areca plantation at Nadti River">
+  <div class="band"><div class="wrap">
+    <h1>Nadti River Homestay</h1>
+    <p class="sub">Riverside nature villas in the heart of Malnad</p>
+    <p class="loc">Adugodu, Araga, Thirthahalli, Karnataka</p>
+    <div class="row"><span class="price">From ₹1,500 per person a night</span><a class="btn ghost" href="#rooms">See the villas</a></div>
+  </div></div>
+</header>
+
+<section class="band" id="stay"><div class="wrap split">
+  <div>
+    <h2>A plantation stay on the banks of the Nadti</h2>
+    <p class="lead" style="margin-top:16px">Our nature villas sit among areca palms and gardens, a short walk from the Nadti river bank. Families and couples stay in private villas and cottages. Larger groups get the villa that best suits their numbers.</p>
+    <div class="times"><div>Check in<b>1 PM</b></div><div>Check out<b>11 AM</b></div></div>
+    <p class="note">Rooms are allocated by group size and availability. Please share a valid photo ID and address proof at booking or check-in, as local regulations require.</p>
+  </div>
+  <div class="tariff">
+    <h3>Nature Villa Stay</h3>
+    <div class="big" style="margin-top:10px">₹1,500<span style="font-size:20px;color:var(--soft);font-weight:600"> + taxes &amp; fees</span></div>
+    <p class="note" style="margin-top:6px">Per person, per night, stay only. Prices vary by season.</p>
+    <ul class="tick">
+      <li>Accommodation in our nature villas</li>
+      <li>Access to the Nadti river bank</li>
+      <li>Common recreational areas</li>
+      <li>Plantation and nature surroundings</li>
+      <li>Parking</li>
+    </ul>
+    <p style="margin:0 0 8px"><b>Meals:</b> breakfast, lunch and dinner are available on pre-order and charged separately.</p>
+    <p style="margin:0"><b>Groups of more than 15:</b> group and corporate discounts available.</p>
+  </div>
+</div></section>
+
+<section class="band tint" id="rooms"><div class="wrap">
+  <h2>The villas</h2>
+  <p class="lead" style="margin-top:12px">Clean, bright rooms under sloping tiled roofs, with tiled bathrooms and glass showers.</p>
+  <div class="roomgrid">
+    <figure><img src="img/room-mural-purple.jpg" alt="Double bed with a lakeside mural wall" loading="lazy"></figure>
+    <figure><img src="img/room-mural-waterfall.jpg" alt="Room with waterfall mural, double and single bed" loading="lazy"></figure>
+    <figure><img src="img/room-group-4.jpg" alt="Room with four single beds" loading="lazy"></figure>
+    <figure><img src="img/hall-kitchenette.jpg" alt="Room with beds and a kitchenette counter" loading="lazy"></figure>
+    <figure><img src="img/room-mural-purple-2.jpg" alt="Double bed room with mural and wardrobes" loading="lazy"></figure>
+    <figure><img src="img/room-group-5.jpg" alt="Room with five beds under a tiled roof" loading="lazy"></figure>
+    <figure><img src="img/hall-long.jpg" alt="Long hall with a row of beds" loading="lazy"></figure>
+    <figure><img src="img/room-simple-3.jpg" alt="Room with two double beds" loading="lazy"></figure>
+    <figure><img src="img/room-simple-2.jpg" alt="Bright room with two double beds" loading="lazy"></figure>
+    <figure><img src="img/room-simple-1.jpg" alt="Room with a single bed and chairs" loading="lazy"></figure>
+    <figure><img src="img/bath-1.jpg" alt="Wood-tiled bathroom with glass shower" loading="lazy"></figure>
+    <figure><img src="img/bath-wash.jpg" alt="Wash basin counter with tiled wall" loading="lazy"></figure>
+    <figure><img src="img/wash-area.jpg" alt="Wash area with basin and towel rack" loading="lazy"></figure>
+    <figure><img src="img/bath-2.jpg" alt="Bathroom with shower cabin" loading="lazy"></figure>
+    <figure><img src="img/bath-3.jpg" alt="Bathroom with geyser and shower" loading="lazy"></figure>
+  </div>
+</div></section>
+
+<section class="band" id="river"><div class="wrap">
+  <h2>River, grounds and campfire nights</h2>
+  <p class="lead" style="margin-top:12px">Walk the laterite paths through the plantation, sit by the river at sunset, or ask for the fireplace in the evening. Riverside camping is also available.</p>
+  <div class="mosaic">
+    <figure class="w t"><img src="img/villas-aerial.jpg" alt="Villas and garden from above"><figcaption>The villas from above</figcaption></figure>
+    <figure><img src="img/river-4.jpg" alt="Calm pool on the Nadti river"><figcaption>The Nadti</figcaption></figure>
+    <figure><img src="img/campfire.jpg" alt="Campfire beside a tent at night"><figcaption>Campfire</figcaption></figure>
+    <figure><img src="img/tent.jpg" alt="Guests sitting outside a tent"><figcaption>Riverside camp</figcaption></figure>
+    <figure><img src="img/sunset.jpg" alt="Sunset over the forest"><figcaption>Sunset</figcaption></figure>
+    <figure class="w"><img src="img/garden-path.jpg" alt="Flowering garden path"><figcaption>Garden walk</figcaption></figure>
+    <figure><img src="img/river-1.jpg" alt="Sandy river bend"></figure>
+    <figure><img src="img/villa-front.jpg" alt="Front of a villa with steps and lawn"></figure>
+    <figure class="w"><img src="img/forest-villa.jpg" alt="Forest canopy and a villa from the air"></figure>
+    <figure><img src="img/river-2.jpg" alt="River winding through trees"></figure>
+    <figure><img src="img/firewood.jpg" alt="Stacking firewood for the campfire"></figure>
+  </div>
+</div></section>
+
+<section class="band tint" id="reviews"><div class="wrap contact">
+  <div>
+    <h2>What guests say</h2>
+    <p class="lead" style="margin-top:14px">Your latest Google reviews and star rating will show here, updating on their own.</p>
+  </div>
+  <div class="todo"><h3>Google reviews feed</h3><p style="margin:0">Switches on once the site is hosted on its own web address. Preview pages can't load outside feeds.</p></div>
+</div></section>
+
+<section class="band" id="insta"><div class="wrap contact">
+  <div>
+    <h2>Follow us on Instagram</h2>
+    <p class="lead" style="margin-top:14px">Your newest Instagram posts will appear here as a photo grid, so the site stays fresh whenever you post.</p>
+  </div>
+  <div class="todo"><h3>Instagram feed</h3><p style="margin:0">Needs your Instagram handle, and switches on once the site is hosted.</p></div>
+</div></section>
+
+<section class="band tint" id="book"><div class="wrap contact">
+  <div>
+    <h2>Plan your stay</h2>
+    <p class="lead" style="margin-top:14px">Tell us your dates, the number of guests and which meals you'd like. A 60% advance confirms the booking.</p>
+    <p><b>Nadti River Homestay</b><br>Adugodu, Araga, Thirthahalli, Karnataka</p>
+  </div>
+  <div class="todo">
+    <h3>Contact details needed</h3>
+    <p style="margin:0">Phone, WhatsApp number, email and the Google Maps link go here. Waiting on these from Sushma before the site goes live.</p>
+  </div>
+</div></section>
+
+<footer class="band green" style="padding-block:28px"><div class="wrap">
+  <span>Nadti River Homestay · Adugodu, Araga, Thirthahalli</span>
+  <a href="#top">Back to top</a>
+</div></footer>
+
