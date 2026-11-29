@@ -98,6 +98,11 @@ nav ul a:hover{color:var(--red)}
 .evpics figure{margin:0;border-radius:12px;overflow:hidden;aspect-ratio:4/3}
 .evpics figure:first-child{grid-column:span 2;aspect-ratio:16/9}
 .evpics img{width:100%;height:100%;object-fit:cover;display:block}
+.evvids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.evvids iframe{width:100%;height:560px;border:0;border-radius:12px;background:#fff}
+.evvids p{margin:0 0 10px;font-weight:700;color:#fff}
+@media(max-width:980px){.evvids{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.evvids{grid-template-columns:minmax(0,1fr)}}
 .mosaic figcaption{position:absolute;left:10px;bottom:10px;background:rgba(10,25,16,.75);color:#fff;font-size:13.5px;padding:3px 9px;border-radius:6px}
 .food{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:34px}
 .menu{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;color:var(--ink)}
@@ -237,6 +242,14 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
     <figure><img src="img/garden-path.jpg" alt="Flowering garden path" loading="lazy"></figure>
     <figure><img src="img/villa-front.jpg" alt="Villa front with lawn" loading="lazy"></figure>
   </div>
+</div>
+<div class="wrap">
+<h3 style="color:#fff;margin:40px 0 0">Recent events on Instagram</h3>
+<div class="evvids">
+  <div><p>Wedding story</p><iframe src="https://www.instagram.com/reel/DdDhmieTFSz/embed" title="Wedding story at Nadti River Homestay on Instagram" loading="lazy" allowtransparency="true" scrolling="no"></iframe></div>
+  <div><p>Wedding teaser</p><iframe src="https://www.instagram.com/reel/Dc9BLYRSNgs/embed" title="Wedding teaser at Nadti River Homestay on Instagram" loading="lazy" allowtransparency="true" scrolling="no"></iframe></div>
+  <div><p>Cricket screening night</p><iframe src="https://www.instagram.com/reel/DZCGk8TSaWN/embed" title="Cricket screening night at Nadti River Homestay on Instagram" loading="lazy" allowtransparency="true" scrolling="no"></iframe></div>
+</div>
 </div></section>
 
 <section class="band tint" id="reviews"><div class="wrap contact">
