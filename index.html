@@ -89,7 +89,7 @@ nav ul a:hover{color:var(--red)}
 .room p{color:var(--soft);margin:8px 0 0}
 .roomgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:30px}
 .roomgrid figure{margin:0;aspect-ratio:4/3;border-radius:12px;overflow:hidden}
-.villa{margin-top:34px}.villa h3{font-family:Bitter,serif;font-size:22px;margin:0 0 4px}.villa p{margin:0;color:var(--muted,#55615a);font-size:15.5px}.villa .roomgrid{margin-top:14px}
+.roomgrid figure{position:relative}.roomgrid figcaption{position:absolute;left:10px;bottom:10px;background:rgba(10,25,16,.75);color:#fff;font-size:13.5px;padding:3px 9px;border-radius:6px}
 .mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:180px;grid-auto-flow:dense;gap:10px;margin-top:32px}
 .mosaic figure{margin:0;border-radius:12px;overflow:hidden;position:relative}
 .mosaic .w{grid-column:span 2}.mosaic .t{grid-row:span 2}
@@ -208,49 +208,21 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 <section class="band tint" id="rooms"><div class="wrap">
   <h2>Rooms and villas</h2>
   <p class="lead" style="margin-top:12px">Clean, bright rooms under sloping tiled roofs, with tiled bathrooms and glass showers. Private rooms for couples and families, and group rooms and halls for larger groups and corporate teams.</p>
-  <div class="villa">
-    <h3>Villa 1</h3>
-    <p>Master bedroom with attached bathroom, plus a hall turned into a second bedroom with its own bathroom.</p>
-    <div class="roomgrid">
-      <figure><img src="img/room-mural-waterfall.jpg" alt="Villa 1 bedroom with waterfall mural, double and single bed" loading="lazy"></figure>
-      <figure><img src="img/room-group-4.jpg" alt="Villa 1 room with four single beds" loading="lazy"></figure>
-      <figure><img src="img/hall-kitchenette.jpg" alt="Villa 1 hall bedroom with beds and a counter" loading="lazy"></figure>
-      <figure><img src="img/bath-1.jpg" alt="Villa 1 wood-tiled bathroom with glass shower" loading="lazy"></figure>
-      <figure><img src="img/bath-wash.jpg" alt="Villa 1 bathroom wash basin counter" loading="lazy"></figure>
-    </div>
-  </div>
-  <div class="villa">
-    <h3>Villa 2</h3>
-    <p>Same layout as Villa 1: master bedroom with attached bathroom, plus a hall bedroom with its own bathroom.</p>
-    <div class="roomgrid">
-      <figure><img src="img/room-mural-purple.jpg" alt="Villa 2 master bedroom with a lakeside mural wall" loading="lazy"></figure>
-      <figure><img src="img/villa2-hall-bedroom.jpg" alt="Villa 2 hall bedroom with four single beds under a tiled roof" loading="lazy"></figure>
-    </div>
-  </div>
-  <div class="villa">
-    <h3>Villa 3</h3>
-    <p>One bedroom with attached bathroom.</p>
-    <div class="roomgrid">
-      <figure><img src="img/villa3-bedroom.jpg" alt="Villa 3 bedroom with four single beds" loading="lazy"></figure>
-      <figure><img src="img/villa3-entrance.jpg" alt="Villa 3 dressing area with wash basin and bathroom doors" loading="lazy"></figure>
-    </div>
-  </div>
-  <div class="villa">
-    <h3>Villa 4: dorm</h3>
-    <p>One long room for groups, with two attached bathrooms.</p>
-    <div class="roomgrid">
-      <figure><img src="img/hall-long.jpg" alt="Villa 4 dorm, a long room with a row of beds" loading="lazy"></figure>
-    </div>
-  </div>
-  <div class="villa">
-    <h3>Villas 5 and 6: new luxury villa</h3>
-    <p>Newly built. Villa 5 is the ground-floor bedroom and Villa 6 the upstairs bedroom, each with an attached bathroom.</p>
-    <div class="roomgrid">
-      <figure><img src="img/room-simple-3.jpg" alt="Villa 5 ground-floor bedroom" loading="lazy"></figure>
-      <figure><img src="img/room-simple-2.jpg" alt="Villa 5 bedroom, bright and airy" loading="lazy"></figure>
-      <figure><img src="img/room-simple-1.jpg" alt="Villa 5 bedroom seating corner" loading="lazy"></figure>
-      <figure><img src="img/room-group-5.jpg" alt="Villa 6 upstairs bedroom under a tiled roof" loading="lazy"></figure>
-    </div>
+  <div class="roomgrid">
+    <figure><img src="img/room-mural-waterfall.jpg" alt="Villa 1 bedroom" loading="lazy"><figcaption>Villa 1</figcaption></figure>
+    <figure><img src="img/room-group-4.jpg" alt="Villa 1 bedroom" loading="lazy"><figcaption>Villa 1</figcaption></figure>
+    <figure><img src="img/hall-kitchenette.jpg" alt="Villa 1 bedroom" loading="lazy"><figcaption>Villa 1</figcaption></figure>
+    <figure><img src="img/bath-1.jpg" alt="Villa 1 bathroom" loading="lazy"><figcaption>Villa 1</figcaption></figure>
+    <figure><img src="img/bath-wash.jpg" alt="Villa 1 bathroom" loading="lazy"><figcaption>Villa 1</figcaption></figure>
+    <figure><img src="img/room-mural-purple.jpg" alt="Villa 2 bedroom" loading="lazy"><figcaption>Villa 2</figcaption></figure>
+    <figure><img src="img/villa2-hall-bedroom.jpg" alt="Villa 2 bedroom" loading="lazy"><figcaption>Villa 2</figcaption></figure>
+    <figure><img src="img/villa3-bedroom.jpg" alt="Villa 3 bedroom" loading="lazy"><figcaption>Villa 3</figcaption></figure>
+    <figure><img src="img/villa3-entrance.jpg" alt="Villa 3 bathroom area" loading="lazy"><figcaption>Villa 3</figcaption></figure>
+    <figure><img src="img/hall-long.jpg" alt="Villa 4 room" loading="lazy"><figcaption>Villa 4</figcaption></figure>
+    <figure><img src="img/room-simple-3.jpg" alt="Villa 5 bedroom" loading="lazy"><figcaption>Villa 5</figcaption></figure>
+    <figure><img src="img/room-simple-2.jpg" alt="Villa 5 bedroom" loading="lazy"><figcaption>Villa 5</figcaption></figure>
+    <figure><img src="img/room-simple-1.jpg" alt="Villa 5 bedroom" loading="lazy"><figcaption>Villa 5</figcaption></figure>
+    <figure><img src="img/room-group-5.jpg" alt="Villa 6 bedroom" loading="lazy"><figcaption>Villa 6</figcaption></figure>
   </div>
 </div></section>
 
